@@ -1,0 +1,3 @@
+# Run from the repository root. Isaac Gym uses a separate environment.
+-r requirements/visualization.txt
+-r requirements/gaussian.txt

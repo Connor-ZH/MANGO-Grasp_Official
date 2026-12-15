@@ -1,0 +1,9 @@
+# Python 3.8. Install the Isaac Gym Preview 4 bindings separately.
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.23.5
+scipy==1.10.1
+trimesh==4.5.3
+pytorch-kinematics==0.7.6
+termcolor==2.4.0
+ninja

@@ -1,0 +1,3 @@
+-r base.txt
+pytorch-lightning==2.4.0
+wandb==0.17.8

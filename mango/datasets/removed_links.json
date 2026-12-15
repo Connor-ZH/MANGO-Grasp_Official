@@ -1,0 +1,14 @@
+{
+  "allegro": [],
+  "barrett": [],
+  "shadowhand": [
+    "forearm",
+    "wrist",
+    "ffknuckle",
+    "mfknuckle",
+    "rfknuckle",
+    "lfknuckle",
+    "thbase"
+  ],
+  "sharpa": []
+}

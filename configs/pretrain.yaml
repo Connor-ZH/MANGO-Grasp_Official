@@ -1,0 +1,33 @@
+defaults:
+  - log.yaml
+  - model.yaml
+  - dataset: pretrain_dataset.yaml
+  - _self_
+
+name: 'mango_grasp_pretrain'
+
+seed: 42
+gpu:
+  - 0
+
+load_from_checkpoint: False
+log_every_n_steps: 5
+
+wandb:
+  project: 'MANGO-Grasp-Pretrain'
+
+training:
+  max_epochs: 1000
+
+  save_dir: '${output_dir}/state_dict'
+  save_every_n_epoch: 10
+
+  lr: 1e-4
+  temperature: 0.1
+  lambda_ctr: 1.0
+  lambda_fk: 1
+  centered_pc: False
+  FKAwareNetworkType: 1
+  contact_map_weighted: True
+  robot_keypoint_num: 256
+  robot_encoder_type: 0

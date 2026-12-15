@@ -1,0 +1,6 @@
+-r base.txt
+torchvision==0.20.1
+pyrender==0.1.45
+open3d==0.19.0
+pillow
+-e ./third_party/nerfstudio

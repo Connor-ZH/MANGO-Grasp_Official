@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the MANGO-Grasp preprint if you use this research code."
+title: "MANGO-Grasp: Mahalanobis Fields over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping"
+authors:
+  - given-names: Heng
+    family-names: Zhang
+  - given-names: Kevin Yuchen
+    family-names: Ma
+  - given-names: Mike Zheng
+    family-names: Shou
+  - given-names: Weisi
+    family-names: Lin
+  - given-names: Yan
+    family-names: Wu
+url: https://arxiv.org/abs/2608.02014

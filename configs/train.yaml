@@ -1,0 +1,32 @@
+defaults:
+  - log.yaml
+  - model.yaml
+  - dataset: cmap_dataset.yaml
+  - _self_
+
+name: mango_grasp
+seed: 42
+gpu: [0]
+split_batch_size: 100
+load_from_checkpoint: false
+log_every_n_steps: 5
+
+model:
+  pretrain_config_name: pretrain
+  pretrain: robot_encoder.ckpt
+  checkpoint_pairs: true
+
+training:
+  max_epochs: 150
+  save_dir: '${output_dir}/state_dict'
+  save_every_n_epoch: 5
+  lr: 1.0e-5
+  loss_kl_weight: 0.01
+  loss_r_weight: 10
+  use_gaussian: true
+  use_gaussian_center_only: false
+  use_rho: true
+  gaussian_encoder_type: 1
+  gaussian_count: 256
+  contact_map_weighted: true
+  clamp_scale: true

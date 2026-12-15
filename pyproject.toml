@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mango-grasp"
+version = "1.0.0"
+license = {file = "LICENSE"}
+description = "Mahalanobis fields for cross-embodiment dexterous grasping"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements/base.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["mango", "mango.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"mango.datasets" = ["*.json", "pretrain_split/*.json"]

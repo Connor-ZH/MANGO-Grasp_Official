@@ -1,0 +1,12 @@
+# Shared dependencies for Python 3.10
+torch==2.5.1
+numpy==1.26.4
+scipy==1.15.3
+pytorch-kinematics==0.7.4
+trimesh==4.4.8
+hydra-core==1.3.2
+cprint==1.2.2
+termcolor==2.4.0
+plyfile==1.1.3
+tqdm
+matplotlib

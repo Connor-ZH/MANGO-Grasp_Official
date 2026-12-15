@@ -1,0 +1,9 @@
+robot_names:
+  - 'barrett'
+  - 'allegro'
+  - 'shadowhand'
+
+debug_object_names: null
+
+batch_size: 24
+num_workers: 4
