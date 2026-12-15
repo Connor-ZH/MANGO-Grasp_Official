@@ -30,16 +30,6 @@
   <a href="https://connor-zh.github.io/MANGO-Grasp/"><img src="https://img.shields.io/badge/Project-Page-66C0FF?style=plastic&amp;logo=Google%20chrome&amp;logoColor=66C0FF" alt="Project Page"></a>
 </p>
 
-<p align="center">
-  <a href="#getting-started">Getting Started</a> ·
-  <a href="#example">Example</a> ·
-  <a href="#evaluation">Evaluation</a> ·
-  <a href="#visualization">Visualization</a> ·
-  <a href="#pretraining">Pretraining</a> ·
-  <a href="#training">Training</a> ·
-  <a href="#3dgs-pipeline">3DGS Pipeline</a> ·
-  <a href="#citation">Citation</a>
-</p>
 
 <p align="center">
   <a href="https://arxiv.org/pdf/2608.02014#page=3"><img src="assets/fig2.png" width="100%" alt="MANGO-Grasp method overview"></a>
